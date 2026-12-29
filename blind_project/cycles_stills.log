@@ -1,0 +1,21 @@
+/home/user/blind_project/blender_cycles.py:64: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes = True
+/home/user/blind_project/blender_cycles.py:79: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:29.017  render           | Saved: '/home/user/blind_project/cycles_wound.png'
+STILL cycles_wound.png seconds 28.03
+01:02.350  render           | Saved: '/home/user/blind_project/cycles_lowered.png'
+STILL cycles_lowered.png seconds 33.32
+01:31.880  render           | Saved: '/home/user/blind_project/cycles_adapter.png'
+STILL cycles_adapter.png seconds 29.51
+01:57.304  render           | Saved: '/home/user/blind_project/cycles_motor.png'
+STILL cycles_motor.png seconds 25.39
+02:29.793  render           | Saved: '/home/user/blind_project/cycles_fabric.png'
+STILL cycles_fabric.png seconds 32.4
+03:09.556  render           | Saved: '/home/user/blind_project/cycles_electronics.png'
+STILL cycles_electronics.png seconds 39.72
+03:42.060  render           | Saved: '/home/user/blind_project/cycles_usb.png'
+STILL cycles_usb.png seconds 32.47
+04:14.137  render           | Saved: '/home/user/blind_project/cycles_final.png'
+STILL cycles_final.png seconds 32.07
+Info: Saved as "blind_cycles_scene.blend"

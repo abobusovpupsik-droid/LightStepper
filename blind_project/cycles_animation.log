@@ -1,0 +1,292 @@
+/home/user/blind_project/blender_cycles.py:64: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes = True
+/home/user/blind_project/blender_cycles.py:79: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:03.837  render           | Saved: '/home/user/blind_project/cycles_frames/down_0000.png'
+FRAME down 0 / 71 seconds 2.96
+00:06.606  render           | Saved: '/home/user/blind_project/cycles_frames/down_0001.png'
+FRAME down 1 / 71 seconds 2.75
+00:09.430  render           | Saved: '/home/user/blind_project/cycles_frames/down_0002.png'
+FRAME down 2 / 71 seconds 2.8
+00:12.202  render           | Saved: '/home/user/blind_project/cycles_frames/down_0003.png'
+FRAME down 3 / 71 seconds 2.75
+00:15.918  render           | Saved: '/home/user/blind_project/cycles_frames/down_0004.png'
+FRAME down 4 / 71 seconds 3.69
+00:18.762  render           | Saved: '/home/user/blind_project/cycles_frames/down_0005.png'
+FRAME down 5 / 71 seconds 2.82
+00:21.695  render           | Saved: '/home/user/blind_project/cycles_frames/down_0006.png'
+FRAME down 6 / 71 seconds 2.91
+00:24.654  render           | Saved: '/home/user/blind_project/cycles_frames/down_0007.png'
+FRAME down 7 / 71 seconds 2.94
+00:27.441  render           | Saved: '/home/user/blind_project/cycles_frames/down_0008.png'
+FRAME down 8 / 71 seconds 2.77
+00:30.262  render           | Saved: '/home/user/blind_project/cycles_frames/down_0009.png'
+FRAME down 9 / 71 seconds 2.8
+00:33.166  render           | Saved: '/home/user/blind_project/cycles_frames/down_0010.png'
+FRAME down 10 / 71 seconds 2.88
+00:36.064  render           | Saved: '/home/user/blind_project/cycles_frames/down_0011.png'
+FRAME down 11 / 71 seconds 2.88
+00:38.827  render           | Saved: '/home/user/blind_project/cycles_frames/down_0012.png'
+FRAME down 12 / 71 seconds 2.74
+00:41.666  render           | Saved: '/home/user/blind_project/cycles_frames/down_0013.png'
+FRAME down 13 / 71 seconds 2.82
+00:44.474  render           | Saved: '/home/user/blind_project/cycles_frames/down_0014.png'
+FRAME down 14 / 71 seconds 2.79
+00:47.203  render           | Saved: '/home/user/blind_project/cycles_frames/down_0015.png'
+FRAME down 15 / 71 seconds 2.71
+00:49.942  render           | Saved: '/home/user/blind_project/cycles_frames/down_0016.png'
+FRAME down 16 / 71 seconds 2.72
+00:52.736  render           | Saved: '/home/user/blind_project/cycles_frames/down_0017.png'
+FRAME down 17 / 71 seconds 2.77
+00:55.491  render           | Saved: '/home/user/blind_project/cycles_frames/down_0018.png'
+FRAME down 18 / 71 seconds 2.73
+00:58.354  render           | Saved: '/home/user/blind_project/cycles_frames/down_0019.png'
+FRAME down 19 / 71 seconds 2.84
+01:01.312  render           | Saved: '/home/user/blind_project/cycles_frames/down_0020.png'
+FRAME down 20 / 71 seconds 2.94
+01:04.080  render           | Saved: '/home/user/blind_project/cycles_frames/down_0021.png'
+FRAME down 21 / 71 seconds 2.75
+01:06.981  render           | Saved: '/home/user/blind_project/cycles_frames/down_0022.png'
+FRAME down 22 / 71 seconds 2.88
+01:09.728  render           | Saved: '/home/user/blind_project/cycles_frames/down_0023.png'
+FRAME down 23 / 71 seconds 2.73
+01:12.509  render           | Saved: '/home/user/blind_project/cycles_frames/down_0024.png'
+FRAME down 24 / 71 seconds 2.76
+01:15.339  render           | Saved: '/home/user/blind_project/cycles_frames/down_0025.png'
+FRAME down 25 / 71 seconds 2.81
+01:18.061  render           | Saved: '/home/user/blind_project/cycles_frames/down_0026.png'
+FRAME down 26 / 71 seconds 2.7
+01:20.895  render           | Saved: '/home/user/blind_project/cycles_frames/down_0027.png'
+FRAME down 27 / 71 seconds 2.82
+01:23.832  render           | Saved: '/home/user/blind_project/cycles_frames/down_0028.png'
+FRAME down 28 / 71 seconds 2.92
+01:26.681  render           | Saved: '/home/user/blind_project/cycles_frames/down_0029.png'
+FRAME down 29 / 71 seconds 2.83
+01:29.536  render           | Saved: '/home/user/blind_project/cycles_frames/down_0030.png'
+FRAME down 30 / 71 seconds 2.82
+01:32.311  render           | Saved: '/home/user/blind_project/cycles_frames/down_0031.png'
+FRAME down 31 / 71 seconds 2.76
+01:35.143  render           | Saved: '/home/user/blind_project/cycles_frames/down_0032.png'
+FRAME down 32 / 71 seconds 2.81
+01:37.973  render           | Saved: '/home/user/blind_project/cycles_frames/down_0033.png'
+FRAME down 33 / 71 seconds 2.81
+01:40.799  render           | Saved: '/home/user/blind_project/cycles_frames/down_0034.png'
+FRAME down 34 / 71 seconds 2.81
+01:43.669  render           | Saved: '/home/user/blind_project/cycles_frames/down_0035.png'
+FRAME down 35 / 71 seconds 2.85
+01:46.655  render           | Saved: '/home/user/blind_project/cycles_frames/down_0036.png'
+FRAME down 36 / 71 seconds 2.97
+01:49.480  render           | Saved: '/home/user/blind_project/cycles_frames/down_0037.png'
+FRAME down 37 / 71 seconds 2.81
+01:52.339  render           | Saved: '/home/user/blind_project/cycles_frames/down_0038.png'
+FRAME down 38 / 71 seconds 2.84
+01:55.571  render           | Saved: '/home/user/blind_project/cycles_frames/down_0039.png'
+FRAME down 39 / 71 seconds 3.22
+01:58.443  render           | Saved: '/home/user/blind_project/cycles_frames/down_0040.png'
+FRAME down 40 / 71 seconds 2.86
+02:01.340  render           | Saved: '/home/user/blind_project/cycles_frames/down_0041.png'
+FRAME down 41 / 71 seconds 2.88
+02:04.189  render           | Saved: '/home/user/blind_project/cycles_frames/down_0042.png'
+FRAME down 42 / 71 seconds 2.84
+02:07.058  render           | Saved: '/home/user/blind_project/cycles_frames/down_0043.png'
+FRAME down 43 / 71 seconds 2.85
+02:10.030  render           | Saved: '/home/user/blind_project/cycles_frames/down_0044.png'
+FRAME down 44 / 71 seconds 2.96
+02:12.971  render           | Saved: '/home/user/blind_project/cycles_frames/down_0045.png'
+FRAME down 45 / 71 seconds 2.93
+02:15.946  render           | Saved: '/home/user/blind_project/cycles_frames/down_0046.png'
+FRAME down 46 / 71 seconds 2.96
+02:18.954  render           | Saved: '/home/user/blind_project/cycles_frames/down_0047.png'
+FRAME down 47 / 71 seconds 2.98
+02:22.161  render           | Saved: '/home/user/blind_project/cycles_frames/down_0048.png'
+FRAME down 48 / 71 seconds 3.19
+02:25.670  render           | Saved: '/home/user/blind_project/cycles_frames/down_0049.png'
+FRAME down 49 / 71 seconds 3.49
+02:28.583  render           | Saved: '/home/user/blind_project/cycles_frames/down_0050.png'
+FRAME down 50 / 71 seconds 2.9
+02:31.648  render           | Saved: '/home/user/blind_project/cycles_frames/down_0051.png'
+FRAME down 51 / 71 seconds 3.05
+02:34.800  render           | Saved: '/home/user/blind_project/cycles_frames/down_0052.png'
+FRAME down 52 / 71 seconds 3.14
+02:37.858  render           | Saved: '/home/user/blind_project/cycles_frames/down_0053.png'
+FRAME down 53 / 71 seconds 3.05
+02:40.892  render           | Saved: '/home/user/blind_project/cycles_frames/down_0054.png'
+FRAME down 54 / 71 seconds 3.02
+02:44.105  render           | Saved: '/home/user/blind_project/cycles_frames/down_0055.png'
+FRAME down 55 / 71 seconds 3.2
+02:47.076  render           | Saved: '/home/user/blind_project/cycles_frames/down_0056.png'
+FRAME down 56 / 71 seconds 2.96
+02:50.128  render           | Saved: '/home/user/blind_project/cycles_frames/down_0057.png'
+FRAME down 57 / 71 seconds 3.04
+02:53.171  render           | Saved: '/home/user/blind_project/cycles_frames/down_0058.png'
+FRAME down 58 / 71 seconds 3.03
+02:56.238  render           | Saved: '/home/user/blind_project/cycles_frames/down_0059.png'
+FRAME down 59 / 71 seconds 3.05
+02:59.380  render           | Saved: '/home/user/blind_project/cycles_frames/down_0060.png'
+FRAME down 60 / 71 seconds 3.13
+03:02.405  render           | Saved: '/home/user/blind_project/cycles_frames/down_0061.png'
+FRAME down 61 / 71 seconds 3.01
+03:05.406  render           | Saved: '/home/user/blind_project/cycles_frames/down_0062.png'
+FRAME down 62 / 71 seconds 2.98
+03:08.406  render           | Saved: '/home/user/blind_project/cycles_frames/down_0063.png'
+FRAME down 63 / 71 seconds 2.99
+03:11.510  render           | Saved: '/home/user/blind_project/cycles_frames/down_0064.png'
+FRAME down 64 / 71 seconds 3.09
+03:14.590  render           | Saved: '/home/user/blind_project/cycles_frames/down_0065.png'
+FRAME down 65 / 71 seconds 3.07
+03:17.602  render           | Saved: '/home/user/blind_project/cycles_frames/down_0066.png'
+FRAME down 66 / 71 seconds 3.0
+03:20.691  render           | Saved: '/home/user/blind_project/cycles_frames/down_0067.png'
+FRAME down 67 / 71 seconds 3.08
+03:23.748  render           | Saved: '/home/user/blind_project/cycles_frames/down_0068.png'
+FRAME down 68 / 71 seconds 3.05
+03:26.791  render           | Saved: '/home/user/blind_project/cycles_frames/down_0069.png'
+FRAME down 69 / 71 seconds 3.03
+03:30.049  render           | Saved: '/home/user/blind_project/cycles_frames/down_0070.png'
+FRAME down 70 / 71 seconds 3.25
+03:33.447  render           | Saved: '/home/user/blind_project/cycles_frames/down_0071.png'
+FRAME down 71 / 71 seconds 3.39
+03:36.737  render           | Saved: '/home/user/blind_project/cycles_frames/up_0000.png'
+FRAME up 0 / 71 seconds 3.28
+03:39.817  render           | Saved: '/home/user/blind_project/cycles_frames/up_0001.png'
+FRAME up 1 / 71 seconds 3.07
+03:42.885  render           | Saved: '/home/user/blind_project/cycles_frames/up_0002.png'
+FRAME up 2 / 71 seconds 3.06
+03:45.944  render           | Saved: '/home/user/blind_project/cycles_frames/up_0003.png'
+FRAME up 3 / 71 seconds 3.05
+03:49.169  render           | Saved: '/home/user/blind_project/cycles_frames/up_0004.png'
+FRAME up 4 / 71 seconds 3.21
+03:52.308  render           | Saved: '/home/user/blind_project/cycles_frames/up_0005.png'
+FRAME up 5 / 71 seconds 3.13
+03:55.559  render           | Saved: '/home/user/blind_project/cycles_frames/up_0006.png'
+FRAME up 6 / 71 seconds 3.24
+03:58.742  render           | Saved: '/home/user/blind_project/cycles_frames/up_0007.png'
+FRAME up 7 / 71 seconds 3.17
+04:01.948  render           | Saved: '/home/user/blind_project/cycles_frames/up_0008.png'
+FRAME up 8 / 71 seconds 3.19
+04:05.051  render           | Saved: '/home/user/blind_project/cycles_frames/up_0009.png'
+FRAME up 9 / 71 seconds 3.09
+04:08.228  render           | Saved: '/home/user/blind_project/cycles_frames/up_0010.png'
+FRAME up 10 / 71 seconds 3.17
+04:11.313  render           | Saved: '/home/user/blind_project/cycles_frames/up_0011.png'
+FRAME up 11 / 71 seconds 3.08
+04:14.639  render           | Saved: '/home/user/blind_project/cycles_frames/up_0012.png'
+FRAME up 12 / 71 seconds 3.32
+04:17.772  render           | Saved: '/home/user/blind_project/cycles_frames/up_0013.png'
+FRAME up 13 / 71 seconds 3.12
+04:20.815  render           | Saved: '/home/user/blind_project/cycles_frames/up_0014.png'
+FRAME up 14 / 71 seconds 3.03
+04:23.957  render           | Saved: '/home/user/blind_project/cycles_frames/up_0015.png'
+FRAME up 15 / 71 seconds 3.13
+04:27.185  render           | Saved: '/home/user/blind_project/cycles_frames/up_0016.png'
+FRAME up 16 / 71 seconds 3.2
+04:30.349  render           | Saved: '/home/user/blind_project/cycles_frames/up_0017.png'
+FRAME up 17 / 71 seconds 3.15
+04:33.392  render           | Saved: '/home/user/blind_project/cycles_frames/up_0018.png'
+FRAME up 18 / 71 seconds 3.03
+04:36.533  render           | Saved: '/home/user/blind_project/cycles_frames/up_0019.png'
+FRAME up 19 / 71 seconds 3.13
+04:39.676  render           | Saved: '/home/user/blind_project/cycles_frames/up_0020.png'
+FRAME up 20 / 71 seconds 3.12
+04:42.805  render           | Saved: '/home/user/blind_project/cycles_frames/up_0021.png'
+FRAME up 21 / 71 seconds 3.12
+04:45.924  render           | Saved: '/home/user/blind_project/cycles_frames/up_0022.png'
+FRAME up 22 / 71 seconds 3.11
+04:49.084  render           | Saved: '/home/user/blind_project/cycles_frames/up_0023.png'
+FRAME up 23 / 71 seconds 3.14
+04:52.295  render           | Saved: '/home/user/blind_project/cycles_frames/up_0024.png'
+FRAME up 24 / 71 seconds 3.2
+04:55.323  render           | Saved: '/home/user/blind_project/cycles_frames/up_0025.png'
+FRAME up 25 / 71 seconds 3.02
+04:58.493  render           | Saved: '/home/user/blind_project/cycles_frames/up_0026.png'
+FRAME up 26 / 71 seconds 3.15
+05:01.969  render           | Saved: '/home/user/blind_project/cycles_frames/up_0027.png'
+FRAME up 27 / 71 seconds 3.46
+05:05.201  render           | Saved: '/home/user/blind_project/cycles_frames/up_0028.png'
+FRAME up 28 / 71 seconds 3.21
+05:08.486  render           | Saved: '/home/user/blind_project/cycles_frames/up_0029.png'
+FRAME up 29 / 71 seconds 3.26
+05:11.509  render           | Saved: '/home/user/blind_project/cycles_frames/up_0030.png'
+FRAME up 30 / 71 seconds 3.01
+05:14.515  render           | Saved: '/home/user/blind_project/cycles_frames/up_0031.png'
+FRAME up 31 / 71 seconds 2.99
+05:17.456  render           | Saved: '/home/user/blind_project/cycles_frames/up_0032.png'
+FRAME up 32 / 71 seconds 2.92
+05:20.293  render           | Saved: '/home/user/blind_project/cycles_frames/up_0033.png'
+FRAME up 33 / 71 seconds 2.82
+05:23.195  render           | Saved: '/home/user/blind_project/cycles_frames/up_0034.png'
+FRAME up 34 / 71 seconds 2.89
+05:26.362  render           | Saved: '/home/user/blind_project/cycles_frames/up_0035.png'
+FRAME up 35 / 71 seconds 3.15
+05:29.270  render           | Saved: '/home/user/blind_project/cycles_frames/up_0036.png'
+FRAME up 36 / 71 seconds 2.89
+05:32.238  render           | Saved: '/home/user/blind_project/cycles_frames/up_0037.png'
+FRAME up 37 / 71 seconds 2.95
+05:35.090  render           | Saved: '/home/user/blind_project/cycles_frames/up_0038.png'
+FRAME up 38 / 71 seconds 2.83
+05:37.907  render           | Saved: '/home/user/blind_project/cycles_frames/up_0039.png'
+FRAME up 39 / 71 seconds 2.8
+05:40.782  render           | Saved: '/home/user/blind_project/cycles_frames/up_0040.png'
+FRAME up 40 / 71 seconds 2.86
+05:43.759  render           | Saved: '/home/user/blind_project/cycles_frames/up_0041.png'
+FRAME up 41 / 71 seconds 2.96
+05:46.746  render           | Saved: '/home/user/blind_project/cycles_frames/up_0042.png'
+FRAME up 42 / 71 seconds 2.97
+05:49.864  render           | Saved: '/home/user/blind_project/cycles_frames/up_0043.png'
+FRAME up 43 / 71 seconds 3.1
+05:52.876  render           | Saved: '/home/user/blind_project/cycles_frames/up_0044.png'
+FRAME up 44 / 71 seconds 2.99
+05:55.846  render           | Saved: '/home/user/blind_project/cycles_frames/up_0045.png'
+FRAME up 45 / 71 seconds 2.95
+05:58.840  render           | Saved: '/home/user/blind_project/cycles_frames/up_0046.png'
+FRAME up 46 / 71 seconds 2.97
+06:01.929  render           | Saved: '/home/user/blind_project/cycles_frames/up_0047.png'
+FRAME up 47 / 71 seconds 3.06
+06:04.953  render           | Saved: '/home/user/blind_project/cycles_frames/up_0048.png'
+FRAME up 48 / 71 seconds 3.0
+06:07.823  render           | Saved: '/home/user/blind_project/cycles_frames/up_0049.png'
+FRAME up 49 / 71 seconds 2.85
+06:10.810  render           | Saved: '/home/user/blind_project/cycles_frames/up_0050.png'
+FRAME up 50 / 71 seconds 2.97
+06:13.806  render           | Saved: '/home/user/blind_project/cycles_frames/up_0051.png'
+FRAME up 51 / 71 seconds 2.98
+06:16.821  render           | Saved: '/home/user/blind_project/cycles_frames/up_0052.png'
+FRAME up 52 / 71 seconds 2.99
+06:19.737  render           | Saved: '/home/user/blind_project/cycles_frames/up_0053.png'
+FRAME up 53 / 71 seconds 2.9
+06:22.728  render           | Saved: '/home/user/blind_project/cycles_frames/up_0054.png'
+FRAME up 54 / 71 seconds 2.97
+06:25.959  render           | Saved: '/home/user/blind_project/cycles_frames/up_0055.png'
+FRAME up 55 / 71 seconds 3.21
+06:29.162  render           | Saved: '/home/user/blind_project/cycles_frames/up_0056.png'
+FRAME up 56 / 71 seconds 3.18
+06:32.482  render           | Saved: '/home/user/blind_project/cycles_frames/up_0057.png'
+FRAME up 57 / 71 seconds 3.29
+06:35.888  render           | Saved: '/home/user/blind_project/cycles_frames/up_0058.png'
+FRAME up 58 / 71 seconds 3.38
+06:39.177  render           | Saved: '/home/user/blind_project/cycles_frames/up_0059.png'
+FRAME up 59 / 71 seconds 3.26
+06:42.900  render           | Saved: '/home/user/blind_project/cycles_frames/up_0060.png'
+FRAME up 60 / 71 seconds 3.7
+06:46.811  render           | Saved: '/home/user/blind_project/cycles_frames/up_0061.png'
+FRAME up 61 / 71 seconds 3.88
+06:50.316  render           | Saved: '/home/user/blind_project/cycles_frames/up_0062.png'
+FRAME up 62 / 71 seconds 3.46
+06:53.599  render           | Saved: '/home/user/blind_project/cycles_frames/up_0063.png'
+FRAME up 63 / 71 seconds 3.24
+06:56.673  render           | Saved: '/home/user/blind_project/cycles_frames/up_0064.png'
+FRAME up 64 / 71 seconds 3.05
+06:59.810  render           | Saved: '/home/user/blind_project/cycles_frames/up_0065.png'
+FRAME up 65 / 71 seconds 3.1
+07:03.135  render           | Saved: '/home/user/blind_project/cycles_frames/up_0066.png'
+FRAME up 66 / 71 seconds 3.3
+07:06.320  render           | Saved: '/home/user/blind_project/cycles_frames/up_0067.png'
+FRAME up 67 / 71 seconds 3.14
+07:09.314  render           | Saved: '/home/user/blind_project/cycles_frames/up_0068.png'
+FRAME up 68 / 71 seconds 2.97
+07:12.381  render           | Saved: '/home/user/blind_project/cycles_frames/up_0069.png'
+FRAME up 69 / 71 seconds 3.04
+07:15.375  render           | Saved: '/home/user/blind_project/cycles_frames/up_0070.png'
+FRAME up 70 / 71 seconds 2.96
+07:18.497  render           | Saved: '/home/user/blind_project/cycles_frames/up_0071.png'
+FRAME up 71 / 71 seconds 3.09

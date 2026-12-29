@@ -1,0 +1,9 @@
+# Local dependencies and generated caches
+.pydeps/
+.tmp/
+.cache/
+__pycache__/
+*.py[cod]
+
+# The final video is already stored under blind_project/.
+teacher_material/blind_jury_cycles.mp4
